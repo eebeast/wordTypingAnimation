@@ -1,0 +1,19 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.cursor {
+    animation: blink 600ms ease-in-out infinite;
+}
+
+@keyframes blink {
+    from {
+        border-right: 2px solid white;
+    }
+
+    to {
+        border-right: 2px solid olive;
+    }
+}
